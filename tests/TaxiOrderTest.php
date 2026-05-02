@@ -5,10 +5,10 @@ use PHPUnit\Framework\TestCase;
 class TaxiOrderTest extends TestCase
 {
     public function testCalculateEconomyPrice()
-    {
-        $order = new TaxiOrder('Иван', 2, 'economy');
-        $this->assertEquals(100.0, $order->calculatePrice());
-    }
+{
+    $order = new TaxiOrder('Иван', 2, 'economy');
+    $this->assertEquals(999.0, $order->calculatePrice());
+}
 
     public function testCalculateComfortPrice()
     {
